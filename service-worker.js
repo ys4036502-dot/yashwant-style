@@ -1,4 +1,4 @@
-const C="ys-v1",FILES=["./","index.html","manifest.json","icon-192.png","icon-512.png"];
+const C="ys-v2",FILES=["./","index.html","manifest.json","icon-192.png","icon-512.png"];
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)))});
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("ys-")&&x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 /* network first, cached app when offline; audio is left to the browser */

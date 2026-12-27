@@ -14,3 +14,8 @@ If an option is hidden on the phone, turn on "Desktop site" in the Chrome menu.
 
 Only upload music you have the rights to. Files in a public repository can be downloaded by anyone.
 Favorites and playlists are saved only on that phone. Songs need internet to play.
+
+
+## Added release
+- Dil Offline — Hindi — `dil-offline.mp3`
+- Upload `dil-offline.mp3` alongside the updated `index.html` in the repository root.
